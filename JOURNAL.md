@@ -75,4 +75,13 @@ after solving all the errors I DRC the board and found more errors . SO I solved
 <br> <img width="722" height="701" alt="Screenshot 2026-12-20 003914" src="https://github.com/user-attachments/assets/2f1c22e8-4cb0-42a5-ab73-7964a73abc47" />
 <br>
 
-<br><br><br><br>
+## December  20  -   1.0 hour
+###  added everthing to  github and BOM/README
+
+So I organized ever important file related to the project and pushed it onto github then I made the BOM.csv and then made the proper readme 
+
+
+<br><img width="1798" height="911" alt="Screenshot 2026-12-20 013239" src="https://github.com/user-attachments/assets/8218f1f8-d54e-46ee-af07-5a81f1ec64a5" />
+<br>
+
+
