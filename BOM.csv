@@ -1,0 +1,34 @@
+Name,Description,Quantity,Total Price (USD),Link
+C2,"47uF aluminum electrolytic capacitor, 450V, ±20% (matched part: KM476M450K25RR0VH2FP0)",2.0,1.3448,https://jlcpcb.com/partdetail/3127-KM476M450K25RR0VH2FP0/C2746
+C3,"10uF, 6.3V, X5R, ±20%, 0603 multilayer ceramic capacitor",20.0,0.206,https://jlcpcb.com/partdetail/2043-CL10A106MQ8NNNC/C1691
+C4,"100nF, 6.3V, X5R, ±10%, 0201 multilayer ceramic capacitor",20.0,0.038,https://jlcpcb.com/partdetail/MurataElectronics-GRM033R60J104KE19D/C76928
+C5,"22uF, 10V, X5R, ±10%, 1206 multilayer ceramic capacitor",8.0,1.4552,https://jlcpcb.com/partdetail/2211-1206X226K100NT/C1859
+C6,"22uF, 10V, X5R, ±10%, 1206 multilayer ceramic capacitor",8.0,1.4552,https://jlcpcb.com/partdetail/2211-1206X226K100NT/C1859
+"C1X1,C2X1,C3X1,C5(1UF)1,C6(100NF)1","Matched part description: 10uF, 16V, X5R, ±10%, 0805 multilayer ceramic capacitor (BOM comment was 'C')",20.0,0.43,https://jlcpcb.com/partdetail/2065-CL21A106KOQNNNE/C1713
+D1,0201 LED indicator (matched part MHT126UGCT; verify because BOM comment says LED),20.0,0.614,https://jlcpcb.com/partdetail/MEIHUA-MHT126UGCT/C55613447
+D8,"1N4001 general-purpose diode, DO-41, 50V, 1A",7.0,0.1092,https://jlcpcb.com/partdetail/MDD_Microdiode_Semiconductor-1N4001/C2456
+J1,"USB-C receptacle / USB 2.0, 16-pin footprint (matched listing is a USB conversion module; verify before ordering)",0.0,0.0,https://jlcpcb.com/partdetail/Waveshare-USB_CANA/C22438989
+L1,"2.2uH power inductor, 2.3A, 42mΩ",20.0,0.538,https://jlcpcb.com/partdetail/SHOUHAN-CY43_22UH/C2929416
+L2,"4.7uH inductor, 0603 (matched listing description indicates 4.7uH; verify BOM comment)",20.0,0.5,https://jlcpcb.com/partdetail/Sunlord-SDFL1608Q4R7KTF/C1034
+Q1,"AO3401A P-channel MOSFET, SOT-23, 30V, 4A",6.0,0.4728,https://jlcpcb.com/partdetail/Alpha_OmegaSemicon-AO3401A/C15127
+"R1,R2","33Ω, ±1%, 0201 thick-film chip resistor",20.0,0.024,https://jlcpcb.com/partdetail/301748-RC01W33R0FT/C320843
+"R3,R4","5.1kΩ, ±1%, 0201 thick-film chip resistor",20.0,0.02,https://jlcpcb.com/partdetail/259874-0201WMF5101TEE/C270344
+R6,"1kΩ, 0201 chip resistor",20.0,0.024,https://jlcpcb.com/partdetail/SAE-1RC0201J0102/C54530604
+"R1(10K)1,R2(100R)1","Resettable fuse, 0805 (matched listing: FSMD050-0805-R; verify because designators/comments are unusual)",6.0,0.528,https://jlcpcb.com/partdetail/FuzetecTech-FSMD050_0805R/C181350
+"SW1,SW2","SPST slide/rocker DIP switch, SMD (matched part DSIC01LSGET)",5.0,2.19,https://jlcpcb.com/partdetail/55973-DSIC01LSGET/C54948
+U5,ESP32-S3-WROOM-1 family Wi-Fi/Bluetooth module (matched listing is ESP32-S3-WROOM-1U-N16R8; verify exact variant),2.0,10.6934,https://jlcpcb.com/partdetail/3522416-ESP32_S3_WROOM_1UN16R8/C3013946
+U2,"AP63203WU step-down DC-DC converter, TSOT-23-6 (matched part AP63203WU-7; listed total is 0)",2.0,0.0,https://jlcpcb.com/partdetail/DiodesIncorporated-AP63203WU7/C780769
+Standard PCBA Price,JLCPCB standard PCBA subtotal (summary of the fees below; not an additional charge),1.0,83.49,
+Setup Fee,PCBA setup fee,1.0,25.75,
+Stencil,Stencil fee,1.0,8.27,
+Panel,Panel fee,1.0,0.0,
+Large Size,Large-size surcharge,1.0,0.0,
+Components (16 items),"Component cost subtotal; summary only, already represented by the component line items above",16.0,19.19,
+Feeders Loading Fee,Feeder loading fee,1.0,21.7,
+SMT Assembly,SMT assembly fee,1.0,0.87,
+Hand-soldering Labor Fee,Hand-soldering labor fee,1.0,3.61,
+Manual Assembly,Manual assembly fee,1.0,0.3,
+X-Ray Inspection,X-ray inspection fee,1.0,3.3,
+Packaging Fee,Packaging fee,1.0,0.5,
+Shipping,Shipping charge (USD),1.0,11.2,
+GRAND TOTAL,Standard PCBA price ($83.49) + shipping ($11.20),1.0,94.69,
