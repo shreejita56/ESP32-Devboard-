@@ -16,7 +16,7 @@ then I added all the important connections labels onto the ESP32-S3-WROOM-1 conn
 <br><img width="785" height="423" alt="Screenshot 2026-12-19 010507" src="https://github.com/user-attachments/assets/3081a439-76e9-424b-9883-097c1c22d574" />
 <br>
 
-## December  19  -   2.5 hour
+## December  19  -   2.75 hour
 ### Did the PCB Layout 
 So I started up with the PCB layout and this is how it looked 
 <br> <img width="392" height="542" alt="Screenshot 2026-12-19 155902" src="https://github.com/user-attachments/assets/95a06784-4398-468a-b6e1-2e7b9583be0d" />
@@ -36,7 +36,7 @@ after that I placed and organized the voltage regulator and the switch circuit <
 then I added all the decoupling capacitors and this is how it looks finally <br><img width="752" height="772" alt="Screenshot 2026-12-19 161558" src="https://github.com/user-attachments/assets/ac3b9d86-02b6-4cff-81d4-206e1a46ed29" />
 <br>
 
-## December  19  -   1.0 hour
+## December  19  -   1.25 hour
 ### Finalizing the PCB Layout
 
 So First I added the boundary and curved it edges then I started adding text Infront of each connector pin specifying which connection it is connected to <br> <img width="335" height="577" alt="Screenshot 2026-12-19 161949" src="https://github.com/user-attachments/assets/b207ef98-ad6f-4900-b891-fc82d9f27cc2" />
@@ -47,7 +47,7 @@ So First I added the boundary and curved it edges then I started adding text Inf
 
 
 
-## December  19-20  -   2.75 hour
+## December  19-20  -   3.25 hour
 ### Routing the PCB 
 
 So first I routed the differential pair <br> <img width="1082" height="728" alt="Screenshot 2026-12-19 234916" src="https://github.com/user-attachments/assets/3c6e8a87-1e27-4a9b-9daa-d57087e5bbb6" />
@@ -63,6 +63,16 @@ then I started routing the left side. While routing I has to make multiple chang
 <br> 
 
 
-
+## December  20  -   1.75 hour
+###  Solving all the disconnections and DRC the board 
+So I had a look onto the board and it had a lot of disconnections <br><img width="462" height="673" alt="Screenshot 2026-12-20 002511" src="https://github.com/user-attachments/assets/bbfd9de8-d56f-43d2-b006-74d894d45693" />
+ <br> <img width="1340" height="438" alt="Screenshot 2026-12-20 002627" src="https://github.com/user-attachments/assets/ef124cf7-075b-4c18-b360-ee073b60810c" />
+<br> So I started solving them one by one <br> <img width="651" height="607" alt="Screenshot 2026-12-20 002927" src="https://github.com/user-attachments/assets/a0ab2b56-c8cf-4f2c-9475-46810e5c1061" />
+ <br> more errors So I staring solving them as well <br><img width="757" height="492" alt="Screenshot 2026-12-20 002949" src="https://github.com/user-attachments/assets/298bb0d2-13af-4006-83f7-203832ad771e" />
+<br><img width="460" height="348" alt="Screenshot 2026-12-20 003151" src="https://github.com/user-attachments/assets/5bb3fb07-b2e2-472b-92de-d48c34010c1b" />
+ <br>
+after solving all the errors I DRC the board and found more errors . SO I solved them and this is how it looks NOW <br> <img width="846" height="706" alt="Screenshot 2026-12-20 003835" src="https://github.com/user-attachments/assets/f5928aba-be96-4890-86c0-975d284883d4" />
+<br> <img width="722" height="701" alt="Screenshot 2026-12-20 003914" src="https://github.com/user-attachments/assets/2f1c22e8-4cb0-42a5-ab73-7964a73abc47" />
+<br>
 
 <br><br><br><br>
