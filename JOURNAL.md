@@ -84,4 +84,11 @@ So I organized ever important file related to the project and pushed it onto git
 <br><img width="1798" height="911" alt="Screenshot 2026-12-20 013239" src="https://github.com/user-attachments/assets/8218f1f8-d54e-46ee-af07-5a81f1ec64a5" />
 <br>
 
+### MADE THE SCHEMATICS  -   4.5 hour
+### Did the PCB Layout   -   2.75 hour
+### Finalizing the PCB Layout -   1.25 hour
+### Routing the PCB  -   3.25 hour
+###  Solving all the disconnections and DRC the board -   1.75 hour
+###  added everthing to  github and BOM/README -   1.0 hour
+### Total - 14.5 hour
 
