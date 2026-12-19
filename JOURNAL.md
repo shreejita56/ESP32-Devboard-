@@ -16,5 +16,33 @@ then I added all the important connections labels onto the ESP32-S3-WROOM-1 conn
 <br><img width="785" height="423" alt="Screenshot 2026-12-19 010507" src="https://github.com/user-attachments/assets/3081a439-76e9-424b-9883-097c1c22d574" />
 <br>
 
+## December  19  -   2.5 hour
+### Did the PCB Layout 
+So I started up with the PCB layout and this is how it looked 
+<br> <img width="392" height="542" alt="Screenshot 2026-12-19 155902" src="https://github.com/user-attachments/assets/95a06784-4398-468a-b6e1-2e7b9583be0d" />
+<br>
+then I started organizing components to it's circuit . First I made the USB-C circuit <br> <img width="343" height="332" alt="Screenshot 2026-12-19 160044" src="https://github.com/user-attachments/assets/d2b8e961-f001-412f-b6d5-dde678ed3600" />
+<br>
+then I moved to make the Voltage regulator circuit <br> <img width="875" height="552" alt="Screenshot 2026-12-19 160331" src="https://github.com/user-attachments/assets/252ae244-0644-4195-8dc6-69f08a01eb4a" />
+<br> this is how it looks at the end <br> <img width="837" height="422" alt="Screenshot 2026-12-19 160643" src="https://github.com/user-attachments/assets/3d239748-748d-4576-aba7-79b0fd7578d5" />
+<br>
+at the the the switch circuit <br><img width="737" height="258" alt="Screenshot 2026-12-19 160850" src="https://github.com/user-attachments/assets/09738e65-f63f-47e6-baa8-69b84730b8c5" />
+<br>
+Now this is how the PCB looks now .<br><img width="497" height="633" alt="Screenshot 2026-12-19 160856" src="https://github.com/user-attachments/assets/af71383e-ffb3-4d6a-a6bb-fec20e98f76a" />
+<br> Now I started placing everything the the order first I placed the ESP32 and the connectors pin with the USB-c and the resistor <br><img width="718" height="758" alt="Screenshot 2026-12-19 161045" src="https://github.com/user-attachments/assets/65a2ed30-6b69-47cf-a219-2a42f61d41fc" />
+<br>
+after that I placed and organized the voltage regulator and the switch circuit <br><img width="527" height="622" alt="Screenshot 2026-12-19 161422" src="https://github.com/user-attachments/assets/e38b4fc7-d351-46b6-b3a1-f51e6d75ff16" />
+<br>
+then I added all the decoupling capacitors and this is how it looks finally <br><img width="752" height="772" alt="Screenshot 2026-12-19 161558" src="https://github.com/user-attachments/assets/ac3b9d86-02b6-4cff-81d4-206e1a46ed29" />
+<br>
+
+## December  19  -   1.0 hour
+### Finalizing the PCB Layout
+
+So First I added the boundary and curved it edges then I started adding text Infront of each connector pin specifying which connection it is connected to <br> <img width="335" height="577" alt="Screenshot 2026-12-19 161949" src="https://github.com/user-attachments/assets/b207ef98-ad6f-4900-b891-fc82d9f27cc2" />
+<br> then after all that I added a text LOGO in the back side and this is the final look <br><img width="532" height="552" alt="Screenshot 2026-12-19 162859" src="https://github.com/user-attachments/assets/7a44a5a2-d355-4e77-ad5d-446c013b20e7" />
+<br><img width="670" height="720" alt="Screenshot 2026-12-19 162809" src="https://github.com/user-attachments/assets/7a175206-3dc1-44cc-8db3-789145235683" />
+<br><img width="631" height="666" alt="Screenshot 2026-12-19 162751" src="https://github.com/user-attachments/assets/f9bc7f8f-221c-472f-b264-5e68ffc54397" />
+<br>
 
 <br><br><br><br>
