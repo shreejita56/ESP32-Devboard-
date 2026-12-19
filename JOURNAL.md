@@ -45,4 +45,24 @@ So First I added the boundary and curved it edges then I started adding text Inf
 <br><img width="631" height="666" alt="Screenshot 2026-12-19 162751" src="https://github.com/user-attachments/assets/f9bc7f8f-221c-472f-b264-5e68ffc54397" />
 <br>
 
+
+
+## December  19-20  -   2.75 hour
+### Routing the PCB 
+
+So first I routed the differential pair <br> <img width="1082" height="728" alt="Screenshot 2026-12-19 234916" src="https://github.com/user-attachments/assets/3c6e8a87-1e27-4a9b-9daa-d57087e5bbb6" />
+<br> then I routed the voltage regulator circuit <br> <img width="963" height="770" alt="Screenshot 2026-12-19 235135" src="https://github.com/user-attachments/assets/ac17ad6e-5042-4111-865a-5593a7dcee4f" />
+<br> after that I routed all the other components <br> <img width="1113" height="781" alt="Screenshot 2026-12-19 235422" src="https://github.com/user-attachments/assets/8ced4c67-5772-4f60-b4ce-dd8fbfa2762e" />
+<br> then I started routing to the Connectors . First I routed the right connector I made sure that the routs are clean and easy for fillzone and have space for other routs as well <br> <img width="772" height="565" alt="Screenshot 2026-12-19 235655" src="https://github.com/user-attachments/assets/0beadede-5dd0-4471-8be2-22b071cddeac" />
+<br> <img width="780" height="776" alt="Screenshot 2026-12-20 000403" src="https://github.com/user-attachments/assets/eade65fd-b999-4368-b6eb-9bfc8e107625" />
+<br> 
+then I started routing the left side. While routing I has to make multiple changes onto the pre existing routs and other <br> <img width="375" height="750" alt="Screenshot 2026-12-20 000750" src="https://github.com/user-attachments/assets/1b02552a-dc50-414b-8f6a-0861dd128268" />
+<br> <img width="582" height="653" alt="Screenshot 2026-12-20 001136" src="https://github.com/user-attachments/assets/4c991129-0b55-44bf-847c-b590b1605f6d" />
+<br> at the end I added the fillzone <br> <img width="913" height="715" alt="Screenshot 2026-12-20 001247" src="https://github.com/user-attachments/assets/84fecb19-bb8c-4efe-9991-648f80a9a686" />
+<br>  <img width="632" height="650" alt="Screenshot 2026-12-20 001347" src="https://github.com/user-attachments/assets/b6f93bb0-4396-42d2-8781-3335b5696c7b" />
+<br> 
+
+
+
+
 <br><br><br><br>
